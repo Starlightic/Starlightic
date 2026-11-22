@@ -21,10 +21,6 @@
   </a>
 </p>
 
-<p>
-<img src="https://static.wikitide.net/doorswiki/a/a2/Starlight_icon.svg" width="300px" alt="Icon" >
-</p>
-
 ```
 ✨ | I like all the oomfs/friends i have! i love you guys!
 ```
