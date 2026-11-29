@@ -2,14 +2,15 @@
 <img src="https://static.wikitide.net/doorswiki/a/a2/Starlight_icon.svg" width="50px" rotate=(30deg) alt="Icon">
 </p> 
 
-<h2> ✨ HELLO, IM RAVEN! </h2>
+<h2> ✨ HELLO, IM STARLIGHT / RAVEN! </h2>
 
 ### ⭐| ABOUT ME!
 
 ```
+⭐ | Starlight DOORS fictkin
 ✨ | I am Self learnin artist mainly leaning to Concept Art. Currently studying Programming + planning to study Fashion design
 ⭐ | Agender. He/They
-✨ | Interests are: Roblox Doors, Flood escape 2, Deltarune, Dandy's world, Hollow Knight and Miraculous Ladybug
+✨ | Interests are: Roblox DOORS, Flood escape 2, Deltarune, Dandy's world, Hollow Knight and Miraculous Ladybug
 ```
 
 <p align="center">
