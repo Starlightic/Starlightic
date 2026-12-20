@@ -4,7 +4,10 @@
 
 <h2> ✨ HELLO, IM STARLIGHT / RAVEN! </h2>
 
+$\color{#FFD700}{\textsf{testing}}$
+
 ### ⭐| ABOUT ME!
+
 
 ```
 ⭐ | Starlight DOORS fictkin
