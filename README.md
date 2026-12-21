@@ -10,7 +10,7 @@
 
 <details>
 <summary align="justify">+</summary>
-$\color{#EEE8AA}{\textsf{ Im a Starlight from Doors Fictkin, I don't mind doubles}}
+$\color{#EEE8AA}{\textsf{ Im a Starlight from Doors Fictkin, I don't mind doubles}}$
 </details>
 
 <p align="center">
