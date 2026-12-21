@@ -26,8 +26,8 @@ $\color{#B8860B}{\textsf{ I Don't like when my past is mentioned up nor make jok
 
 <details>
 <summary align="justify"> $\color{#B8860B}{\textsf{ - }}$ </summary>
-$\color{#B8860B}{\textsf{ I have Anger issues, Im serious I have a hard time controlling my anger plus im a very jealous person so always try to interact with caution especially}}$ <br>
-$\color{#B8860B}{\textsf{ when really frustated/Angry.}}$ <br>
+$\color{#B8860B}{\textsf{ I have Anger issues, Im serious I have a hard time controlling my anger plus im a very jealous person so always try to interact with}}$ <br>
+$\color{#B8860B}{\textsf{ caution especially when really frustated/Angry.}}$ <br>
 </details>
 
 <p align="center">
@@ -39,7 +39,9 @@ $\color{#B8860B}{\textsf{ when really frustated/Angry.}}$ <br>
   </a>
 </p>
 
+<div align="center">
 <p><a href="https://doorsgame.wiki/wiki/File:Starlight_render.png#/media/File:Starlight_render.png"><img src="https://static.wikitide.net/doorswiki/thumb/b/bd/Starlight_render.png/2048px-Starlight_render.png" alt="Starlight render.png" height="600"></a><br><a href="https://doorsgame.wiki/wiki/Special:Redirect/page/25826"></a></p>
+</div>
 
 <hr>
 
