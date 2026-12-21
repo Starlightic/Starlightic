@@ -26,7 +26,7 @@ $\color{#B8860B}{\textsf{ I Don't like when my past is mentioned up nor make jok
 
 <details>
 <summary align="justify"> $\color{#B8860B}{\textsf{ - }}$ </summary>
-$\color{#B8860B}{\textsf{ I have Anger issues, Im serious I have a hard time controlling my anger plus im a very jealous person so always try to interact why caution especially}}$ <br>
+$\color{#B8860B}{\textsf{ I have Anger issues, Im serious I have a hard time controlling my anger plus im a very jealous person so always try to interact with caution especially}}$ <br>
 $\color{#B8860B}{\textsf{ when really frustated/Angry.}}$ <br>
 </details>
 
