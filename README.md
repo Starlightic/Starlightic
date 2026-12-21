@@ -1,5 +1,4 @@
-<img src="https://static.wikitide.net/doorswiki/a/a2/Starlight_icon.svg" width="100px" rotate=(90deg) alt="Icon"> [![Typing SVG](https://readme-typing-svg.demolab.com?font=oswald&weight=300&size=25&duration=2000&pause=1&color=FAC252&center=true&multiline=true&repeat=false&width=750&lines=%22Oh...+Hello.+I'm+surprised+you+found+this+place...%22)](https://git.io/typing-svg)
-
+<img src="https://static.wikitide.net/doorswiki/a/a2/Starlight_icon.svg" width="100px" rotate=(90deg) alt="Icon"> [![Typing SVG](https://readme-typing-svg.demolab.com?font=oswald&weight=300&size=25&duration=4000&pause=1&color=FAC252&center=true&multiline=true&repeat=false&width=750&lines=%22Oh...+Hello.+I'm+surprised+you+found+this+place...%22)](https://git.io/typing-svg)
 <h1 align="center">$\color{#FFD700}{\textsf{STARLIGHT/RAVEN}}$ </h1>
 
 <h3 align="center"> $\color{#FFD700}{\textsf{⭐| ABOUT ME!}}$ </h3>
