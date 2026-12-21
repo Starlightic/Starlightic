@@ -6,11 +6,28 @@
 
 #### $\color{#EEE8AA}{\textsf{✨ | I am Self learnin artist . Currently Studying Programming. }}$<br>
 #### $\color{#EEE8AA}{\textsf{⭐ | Agender. He/They. 17Teen}}$ <br>
-
+#### $\color{#EEE8AA}{\textsf{✨ | I Speak Spanish + English. Im Mexican }}$<br>
 
 <details>
-<summary align="justify">+</summary>
-$\color{#EEE8AA}{\textsf{ Im a Starlight from Doors Fictkin, I don't mind doubles}}$
+<summary align="justify"> $\color{#FFD700}{\textsf{ ✨ Extra }}$ </summary>
+$\color{#EEE8AA}{\textsf{ ⭐ | Im a Starlight from DOORS Fictkin, I don't mind doubles}}$ <br>
+$\color{#EEE8AA}{\textsf{ ✨ | MAIN INTERESTS: DOORS and FLOOD ESCAPE 2}}$ <br>
+$\color{#778899}{\textsf{ 🌑 | SUB INTERESTS: hollow knight , miraculous ladybug, roblox bedwars, boss fighting stages and dandy's world}}$ <br>
+</details>
+
+<hr>
+
+<details>
+<summary align="justify"> $\color{#FFD700}{\textsf{ ✨ dni + Boundaries }}$ </summary>
+$\color{#B8860B}{\textsf{ BASIC DNI! + PLS IF YOU ARE BOUNDARY BREAKER ALSO DNI }}$ <br>
+$\color{#B8860B}{\textsf{ Forsaken fans, Interact with Caution. Roblox Bedwars fans, do not interact unless i do / unless friend }}$ <br>
+$\color{#B8860B}{\textsf{ I Don't like when my past is mentioned up nor make jokes about it unless we are very close. }}$ <br>
+</details>
+
+<details>
+<summary align="justify"> $\color{#B8860B}{\textsf{ - }}$ </summary>
+$\color{#B8860B}{\textsf{ I have Anger issues, Im serious I have a hard time controlling my anger plus im a very jealous person so always try to interact why caution especially}}$ <br>
+$\color{#B8860B}{\textsf{ when really frustated/Angry.}}$ <br>
 </details>
 
 <p align="center">
@@ -22,6 +39,9 @@ $\color{#EEE8AA}{\textsf{ Im a Starlight from Doors Fictkin, I don't mind double
   </a>
 </p>
 
-```
-✨ | I like all the oomfs/friends i have! i love you guys!
-```
+<p><a href="https://doorsgame.wiki/wiki/File:Starlight_render.png#/media/File:Starlight_render.png"><img src="https://static.wikitide.net/doorswiki/thumb/b/bd/Starlight_render.png/2048px-Starlight_render.png" alt="Starlight render.png" height="600"></a><br><a href="https://doorsgame.wiki/wiki/Special:Redirect/page/25826"></a></p>
+
+<hr>
+
+⭐ My awesome Friends + Oomfs | @magicalprincess . @honchosoffice . @skibidbanhammer . + MY BOYFRIEND SUBZERO <3 + Other platform friends ;D
+
