@@ -21,7 +21,10 @@ $\color{#778899}{\textsf{ 🌑 | SUB INTERESTS: hollow knight , miraculous ladyb
 <summary align="justify"> $\color{#FFD700}{\textsf{ ✨ dni + Boundaries }}$ </summary>
 $\color{#B8860B}{\textsf{ BASIC DNI! + PLS IF YOU ARE BOUNDARY BREAKER ALSO DNI }}$ <br>
 $\color{#B8860B}{\textsf{ Forsaken fans, Interact with Caution. Roblox Bedwars fans, do not interact unless i do / unless friend }}$ <br>
+$\color{#B8860B}{\textsf{ BDFI Fans IWEC or just do not interact at all please!}}$ <br>
 $\color{#B8860B}{\textsf{ I Don't like when my past is mentioned up nor make jokes about it unless we are very close. }}$ <br>
+$\color{#B8860B}{\textsf{ Mentioning BDFI again. this Media triggers me. PLEASE PLEASE keep this in mind.}}$ <br>
+$\color{#B8860B}{\textsf{ Do NOT ship me with OTHER FRIENDS OR RANDOM PEOPLE}}$ <br>
 </details>
 
 <details>
